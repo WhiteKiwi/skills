@@ -49,6 +49,38 @@
         ]
       }
     },
+    "find-references": {
+      "version": "0.1.0",
+      "display_name": "Find References",
+      "short_description": "Find credible examples and learn how practitioners work.",
+      "category": "Productivity",
+      "homepage": "https://github.com/WhiteKiwi/skills/tree/main/skills/find-references",
+      "required_bins": [],
+      "capabilities": [
+        "Reference Research",
+        "Comparative Analysis"
+      ],
+      "default_prompt": "Use $find-references to compare credible examples and practitioner guidance for this problem.",
+      "default_prompts": [
+        "Find credible references for this problem and explain what to try first.",
+        "Compare how experienced practitioners solve this and where their approaches differ."
+      ],
+      "keywords": [
+        "references",
+        "benchmarking",
+        "research",
+        "practitioner-guides"
+      ],
+      "clawhub": {
+        "slug": "find-references",
+        "name": "Find References",
+        "topics": [
+          "research",
+          "benchmarking",
+          "references"
+        ]
+      }
+    },
     "kiwi-design-system": {
       "version": "0.2.0",
       "display_name": "Kiwi Design System",

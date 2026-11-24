@@ -1,0 +1,19 @@
+{
+  "name": "find-references",
+  "version": "0.1.0",
+  "description": "Use when asked to find references, benchmark approaches, or learn how experienced practitioners work (레퍼런스 찾아줘, 벤치마킹해줘). Compare original work and practitioner guidance, check evidence of adoption or outcomes, and recommend what to try in context.",
+  "author": {
+    "name": "WhiteKiwi",
+    "url": "https://github.com/whitekiwi"
+  },
+  "homepage": "https://github.com/WhiteKiwi/skills/tree/main/skills/find-references",
+  "repository": "https://github.com/whitekiwi/skills",
+  "license": "MIT-0",
+  "keywords": [
+    "references",
+    "benchmarking",
+    "research",
+    "practitioner-guides"
+  ],
+  "skills": "./skills/"
+}

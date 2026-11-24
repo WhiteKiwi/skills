@@ -8,7 +8,7 @@
 
 **Focused workflows. Explicit boundaries. Verified outcomes.**
 
-Portable agent skills for design guidelines, PIP integration, local schedules, and native user services. Install only what you need.
+Portable agent skills for reference research, design guidelines, PIP integration, local schedules, and native user services. Install only what you need.
 
 [Choose a skill](#choose-a-skill) · [Install](INSTALL.md) · [Workflows](docs/workflows.md) · [Distribution](docs/distribution.md) · [Maintain](docs/maintaining.md)
 
@@ -16,6 +16,7 @@ Portable agent skills for design guidelines, PIP integration, local schedules, a
 
 | You want to… | Use | What you get |
 |---|---|---|
+| Learn how practitioners have solved a similar problem | **[Find References](skills/find-references/SKILL.md)** | Credible examples, practitioner guidance, and a first step suited to your constraints |
 | Create, audit, or implement a visual system | **[Create Design Guideline](skills/create-design-guideline/SKILL.md)** | A canonical guideline, evidence-backed findings, semantic tokens, and visual QA for authorized changes |
 | Build with PIP and improve its shared components | **[Kiwi Design System](skills/kiwi-design-system/SKILL.md)** | PIP integration, scoped improvement proposals, upstream contributions, and consumer verification |
 | Find out why a local job did not run | **[Locron](skills/locron/SKILL.md)** | Version-aware diagnosis, dry-run previews, and exact-target verification |
@@ -93,11 +94,12 @@ This requires a published ClawHub version. A GitHub push alone does not publish 
 
 </details>
 
-Replace `create-design-guideline` with `kiwi-design-system`, `locron`, or `loboot`. Adding a catalog never means installing the entire collection.
+For Git-backed clients, replace `create-design-guideline` with `find-references`, `kiwi-design-system`, `locron`, or `loboot`. Adding a catalog never means installing the entire collection.
 
 ## Try it
 
 ```text
+Use find-references to compare how CLI authors help a new user run their first command.
 Use create-design-guideline to create a brand and product guideline for this app.
 Use create-design-guideline to audit our light/dark themes and interaction states.
 Use create-design-guideline to implement the approved guideline and verify the changed screens.
@@ -108,6 +110,7 @@ Use loboot to preview this user service without starting or enabling it.
 
 | Workflow | Prerequisites |
 |---|---|
+| Find References | Access to the original materials or a way to search and open public sources |
 | Create Design Guideline | Product context and assets; Node.js for the bundled contrast checker, or an equivalent verified measurement |
 | Kiwi Design System | A PIP product or explicit request to adopt it; access to the app and design-system source; Node.js and the repository-pinned package manager for builds |
 | Locron | [Locron CLI](https://github.com/WhiteKiwi/locron#installation) on `PATH`; workflow tested through 0.9.2 |

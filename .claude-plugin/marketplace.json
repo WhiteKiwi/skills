@@ -15,6 +15,12 @@
       "version": "0.2.1"
     },
     {
+      "name": "find-references",
+      "source": "./plugins/find-references",
+      "description": "Find credible examples and learn how practitioners work.",
+      "version": "0.1.0"
+    },
+    {
       "name": "kiwi-design-system",
       "source": "./plugins/kiwi-design-system",
       "description": "Apply PIP and contribute shared design-system improvements.",

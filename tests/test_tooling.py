@@ -149,6 +149,15 @@ class ValidationFailureTests(unittest.TestCase):
         with self.assertRaisesRegex(ValidationError, "generated file drift: skills.sh.json"):
             validate_generated(root)
 
+    def test_skill_without_required_binaries_builds_and_validates(self) -> None:
+        root = self.fixture.root
+        path = root / "catalog.json"
+        catalog = json.loads(path.read_text())
+        catalog["skills"]["locron"]["required_bins"] = []
+        path.write_text(json.dumps(catalog))
+        build(root, root / "dist")
+        validate_dist(root, root / "dist")
+
     def test_bad_frontmatter_fails_specifically(self) -> None:
         self.fixture.skill.write_text("name: locron\n", encoding="utf-8")
         self.assert_failure("invalid YAML frontmatter")

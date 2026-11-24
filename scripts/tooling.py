@@ -259,8 +259,8 @@ def load_project(root: Path) -> tuple[dict[str, Any], dict[str, dict[str, Any]]]
         version = info["version"]
         if not isinstance(version, str) or not SEMVER_RE.fullmatch(version):
             raise ValidationError(f"catalog version is not semantic versioning for {skill_name}: {version!r}")
-        if not isinstance(info["required_bins"], list) or not info["required_bins"]:
-            raise ValidationError(f"required_bins must be a non-empty list for {skill_name}")
+        if not isinstance(info["required_bins"], list):
+            raise ValidationError(f"required_bins must be a list for {skill_name}")
         if not isinstance(info["capabilities"], list) or not info["capabilities"]:
             raise ValidationError(f"capabilities must be a non-empty list for {skill_name}")
         if not isinstance(info["default_prompts"], list) or not info["default_prompts"]:
@@ -324,6 +324,8 @@ def _openclaw_skill(source: bytes, required_bins: list[str]) -> bytes:
     if end < 0:
         raise ValidationError("cannot inject OpenClaw metadata into invalid frontmatter")
     bins = "".join(f"\n        - {name}" for name in required_bins)
+    if not required_bins:
+        bins = " []"
     injection = "\nmetadata:\n  openclaw:\n    requires:\n      bins:" + bins
     return (text[:end] + injection + text[end:]).encode()
 

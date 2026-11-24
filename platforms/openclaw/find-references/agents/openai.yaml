@@ -1,0 +1,4 @@
+interface:
+  display_name: "Find References"
+  short_description: "Find credible examples and learn how practitioners work."
+  default_prompt: "Use $find-references to compare credible examples and practitioner guidance for this problem."
